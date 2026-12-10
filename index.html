@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M Raidan Arsyal Yudeindra Kusyuniardi | Portfolio</title>
+<meta name="description" content="Computer Engineering graduate (ITS) focused on full-stack development, IoT and embedded systems, and applied AI.">
+<style>
+:root{--bg:#0f1115;--card:#171a21;--text:#e8eaf0;--muted:#9aa3b2;--accent:#6ea8fe;--line:#262b36}
+@media (prefers-color-scheme: light){:root{--bg:#f7f8fa;--card:#fff;--text:#1a1d24;--muted:#5b6475;--accent:#2563eb;--line:#e3e6ec}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+nav .wrap{display:flex;gap:18px;overflow-x:auto;padding:12px 20px;white-space:nowrap;font-size:.95rem}
+nav a{color:var(--muted)}
+nav a:hover{color:var(--text);text-decoration:none}
+header.hero{padding:72px 0 48px}
+.hero h1{font-size:clamp(1.9rem,6vw,3rem);line-height:1.15;margin:0 0 8px}
+.hero p.role{color:var(--accent);font-weight:600;margin:0 0 16px}
+.hero p.lead{color:var(--muted);max-width:640px;margin:0 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);font-weight:600}
+.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn:hover{text-decoration:none;filter:brightness(1.08)}
+section{padding:40px 0;border-top:1px solid var(--line)}
+section h2{margin:0 0 20px;font-size:1.5rem}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 4px;font-size:1.1rem}
+.meta{color:var(--muted);font-size:.9rem;margin:0 0 10px}
+.card p{margin:0 0 10px}
+.card ul{margin:0 0 10px;padding-left:18px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tag{font-size:.78rem;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.timeline .item{padding:0 0 22px 18px;border-left:2px solid var(--line);position:relative}
+.timeline .item::before{content:"";position:absolute;left:-6px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.timeline h3{margin:0;font-size:1.05rem}
+.timeline ul{margin:6px 0 0;padding-left:18px;color:var(--muted)}
+.skills{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.skills h3{margin:0 0 8px;font-size:1rem}
+footer{padding:32px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;text-align:center}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+<h1>M Raidan Arsyal Yudeindra Kusyuniardi</h1>
+<p class="role">Computer Engineer · Full-Stack · IoT &amp; Embedded · Applied AI</p>
+<p class="lead">Computer Engineering graduate from Institut Teknologi Sepuluh Nopember (ITS) who builds end-to-end systems, from ESP32 and Raspberry Pi firmware to web dashboards and local AI models.</p>
+<div class="btns">
+<a class="btn primary" href="#projects">View projects</a>
+<a class="btn" href="https://github.com/Mirukappy" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="#contact">Contact</a>
+</div>
+</div></header>
+
+<main class="wrap">
+
+<section id="about">
+<h2>About</h2>
+<p>I am a Computer Engineering graduate (Multimedia Internet of Things concentration) with a focus on embedded systems, hardware-software integration, and edge computing. I have designed IoT solutions end to end: programming microcontrollers in C/C++ and Python, collecting sensor data, sending real-time telemetry to the cloud, and showing it on web dashboards.</p>
+<p>I also build full-stack web applications and run AI models locally, and I enjoy turning complex systems into interfaces people can actually use. Outside of coding, I have led student organization operations, events, and e-sports tournaments.</p>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+
+<article class="card">
+<h3>Virtual Try-On Kiosk with Vision-Language Models</h3>
+<p class="meta">2026 · Final project</p>
+<p>Interactive kiosk app that recommends clothing fit by running a Vision-Language Model (Qwen2.5-VL) locally, with 100% output-format compliance and 8.98 s average latency.</p>
+<p>An asynchronous multi-threaded design keeps AI and Text-to-Speech work off the main screen, so the interface stays responsive.</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">CustomTkinter</span><span class="tag">Qwen2.5-VL</span><span class="tag">Text-to-Speech</span></div>
+</article>
+
+<article class="card">
+<h3>Folley: Smart Following Trolley</h3>
+<p class="meta">2024 · Team project</p>
+<p>Web-based Smart POS and inventory system with a responsive frontend and a backend server connected to a Raspberry Pi edge device. A physical barcode scanner checks items against the database in real time during self-checkout.</p>
+<div class="tags"><span class="tag">Web</span><span class="tag">Raspberry Pi</span><span class="tag">Database</span><span class="tag">Barcode</span></div>
+</article>
+
+<article class="card">
+<h3>ESP32 Seller Tracker</h3>
+<p class="meta">2024 · IoT</p>
+<p>GPS-free real-time location tracking using WiFi signal strength (RSSI) from at least 3 access points, with Free Space Path Loss and multilateration.</p>
+<p>Telemetry goes to Blynk (web and mobile) and a remote monitoring dashboard, with a sleep mode to save battery.</p>
+<div class="tags"><span class="tag">ESP32</span><span class="tag">C/C++</span><span class="tag">Blynk</span><span class="tag">Dashboard</span></div>
+</article>
+
+<article class="card">
+<h3>To-Do List Life Dashboard</h3>
+<p class="meta">Sep 2026 · Web</p>
+<p>Responsive task manager built with plain HTML, CSS and JavaScript, using dynamic DOM updates and event handling, version controlled with Git and deployed on GitHub Pages.</p>
+<div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
+</article>
+
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="timeline">
+<div class="item">
+<h3>Robotic Engineer · PT Respati Solusi Rekatama</h3>
+<p class="meta">Jul 2024 – Aug 2024 · Bogor, Indonesia</p>
+<ul>
+<li>Developed a teleoperation control system for an unmanned ground vehicle (UGV) to simplify navigation.</li>
+<li>Mapped analog and digital Xbox controller signals into three-dimensional maneuver commands for drone navigation.</li>
+</ul>
+</div>
+<div class="item">
+<h3>Internal Secretary · HIMATEKKOM ITS</h3>
+<p class="meta">Aug 2024 – Feb 2025</p>
+<ul>
+<li>Oversaw department administration, mentored staff, and quality-checked event proposals and accountability reports.</li>
+<li>Streamlined approval workflows as the main liaison between departments, event committees, and external stakeholders.</li>
+</ul>
+</div>
+<div class="item">
+<h3>Staff Member · HIMATEKKOM ITS</h3>
+<p class="meta">May 2023 – Mar 2024</p>
+<ul>
+<li>Ran operations and logistics for major student engagement programs and a graduation farewell ceremony.</li>
+<li>Initiated and ran internal e-sports tournaments (Valorant and Mobile Legends).</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="card">
+<h3>Computer Engineering · Institut Teknologi Sepuluh Nopember (ITS)</h3>
+<p class="meta">Aug 2021 – Aug 2026 · Surabaya, Indonesia</p>
+<p><strong>GPA 3.03 / 4.00</strong> · Predicate: Very Satisfactory (Sangat Memuaskan)</p>
+<p>Selected courses: Machine Learning, Computer Vision, Digital Image and Video Processing, Embedded Systems, Design and Application of Internet of Things, Data Structures and Algorithm Analysis, Database Management Systems, Computer Networks, Mobile Programming, Wireless Sensor Network.</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div class="card"><h3>Languages</h3><div class="tags"><span class="tag">Python</span><span class="tag">C/C++</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span><span class="tag">SQL</span></div></div>
+<div class="card"><h3>IoT &amp; Embedded</h3><div class="tags"><span class="tag">ESP32</span><span class="tag">Raspberry Pi</span><span class="tag">Sensors</span><span class="tag">Telemetry</span><span class="tag">Edge computing</span></div></div>
+<div class="card"><h3>Web &amp; Data</h3><div class="tags"><span class="tag">Full-stack</span><span class="tag">REST APIs</span><span class="tag">MySQL</span><span class="tag">Git/GitHub</span></div></div>
+<div class="card"><h3>AI &amp; Vision</h3><div class="tags"><span class="tag">Vision-Language Models</span><span class="tag">OpenCV</span><span class="tag">PyTorch</span></div></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Open to IoT engineer and full-stack developer opportunities.</p>
+<p class="meta">Email: <a href="mailto:mraidan.arsyal@gmail.com">mraidan.arsyal@gmail.com</a></p>
+<div class="btns">
+<a class="btn primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=mraidan.arsyal@gmail.com&su=Hello%20Raidan" target="_blank" rel="noopener">Email me</a>
+<button class="btn" id="copyEmail" type="button">Copy email</button>
+<a class="btn" href="https://www.linkedin.com/in/m-raidan-arsyal-yudeindrakusyuniardi-2a3655149/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/Mirukappy" target="_blank" rel="noopener">GitHub</a>
+</div>
+</section>
+
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> M Raidan Arsyal Yudeindra Kusyuniardi</div></footer>
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+var cb=document.getElementById('copyEmail');
+cb.addEventListener('click',function(){
+  var email='mraidan.arsyal@gmail.com';
+  function done(){cb.textContent='Copied!';setTimeout(function(){cb.textContent='Copy email';},2000);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(email).then(done,function(){window.prompt('Copy this email:',email);});
+  }else{window.prompt('Copy this email:',email);}
+});
+</script>
+</body>
+</html>
