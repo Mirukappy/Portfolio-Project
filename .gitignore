@@ -1,0 +1,3 @@
+# Keep photos on this computer only
+images/*
+!images/README.md
